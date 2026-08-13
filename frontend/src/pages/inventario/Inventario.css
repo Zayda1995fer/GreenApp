@@ -1,0 +1,292 @@
+/* Estilos principales basados en la paleta del proyecto (GreenVivero) */
+
+.inventario-page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.inventario-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.inventario-header {
+  margin-bottom: 2rem;
+}
+
+.inventario-header h1 {
+  color: #1a4a28;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.inventario-header p {
+  color: #666;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.inventario-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 300px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: #3db85e;
+}
+
+.checkbox-stock {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Tabla */
+.table-responsive {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+.inventario-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inventario-table th,
+.inventario-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.inventario-table th {
+  background-color: #f1f3f5;
+  color: #1a4a28;
+  font-weight: 600;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem !important;
+  color: #888;
+}
+
+.stock-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.ok-stock {
+  background-color: #e3fcef;
+  color: #1a4a28;
+}
+
+.low-stock {
+  background-color: #fce3e3;
+  color: #b31d1d;
+}
+
+.tipo-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.tipo-badge.entrada {
+  background-color: #e3fcef;
+  color: #1a4a28;
+}
+
+.tipo-badge.salida {
+  background-color: #fce3e3;
+  color: #b31d1d;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.modal-content.lg {
+  max-width: 700px;
+}
+
+.modal-content.xl {
+  max-width: 800px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+}
+
+.modal-content h2 {
+  color: #1a4a28;
+  margin-bottom: 0.5rem;
+}
+
+.modal-content > p {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Formulario ajuste / crear */
+.ajuste-form, .crear-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.form-group.half {
+  flex: 1;
+  min-width: 250px;
+}
+
+.form-group.third {
+  flex: 1;
+  min-width: 150px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.form-actions {
+  display: flex;
+  justify-content:flex-end;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Botones genéricos de la app */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.btn-sm {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.btn-primary {
+  background-color: #3db85e;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #33a150;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #3db85e;
+  color: #3db85e;
+}
+
+.btn-outline:hover {
+  background-color: #f0fdf4;
+}
+
+.btn-cancel {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn-cancel:hover {
+  background-color: #ddd;
+}

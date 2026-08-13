@@ -1,0 +1,515 @@
+/* ================================================================
+   AGENDA — Estilos
+   Paleta: verde vivero + neutros oscuros
+   ================================================================ */
+
+:root {
+  --verde:         #2d7a4f;
+  --verde-claro:   #4caf6e;
+  --verde-bg:      #f0f7f3;
+  --texto:         #1a1f1c;
+  --texto-suave:   #5a6b62;
+  --borde:         #d4e2da;
+  --fondo:         #f8faf9;
+  --blanco:        #ffffff;
+  --sombra:        0 2px 8px rgba(0,0,0,.08);
+  --radio:         10px;
+}
+
+/* ── Página ─────────────────────────────────────────────────────── */
+.agenda-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--fondo);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: var(--texto);
+}
+
+/* ── Header ─────────────────────────────────────────────────────── */
+.agenda-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 24px;
+  background: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+  flex-wrap: wrap;
+}
+
+.agenda-page__titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.agenda-page__titulo h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--verde);
+}
+
+.agenda-page__icono { font-size: 1.4rem; }
+
+.agenda-page__total {
+  background: var(--verde-bg);
+  color: var(--verde);
+  font-size: .75rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+
+.agenda-page__controles {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Navegación semana */
+.agenda-page__nav-semana {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 4px 10px;
+}
+
+.agenda-page__btn-nav {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--verde);
+  padding: 0 6px;
+  line-height: 1;
+}
+
+.agenda-page__btn-hoy {
+  background: var(--verde);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.agenda-page__semana-label {
+  font-size: .85rem;
+  color: var(--texto-suave);
+  min-width: 160px;
+  text-align: center;
+}
+
+/* Select */
+.agenda-page__select {
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 6px 12px;
+  font-size: .85rem;
+  background: var(--blanco);
+  color: var(--texto);
+  cursor: pointer;
+}
+
+/* Toggle vista */
+.agenda-page__toggle-vista {
+  display: flex;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  overflow: hidden;
+}
+
+.agenda-page__btn-vista {
+  background: var(--blanco);
+  border: none;
+  padding: 6px 14px;
+  font-size: .83rem;
+  cursor: pointer;
+  color: var(--texto-suave);
+  transition: background .15s, color .15s;
+}
+
+.agenda-page__btn-vista.--activo {
+  background: var(--verde);
+  color: #fff;
+  font-weight: 600;
+}
+
+.agenda-page__btn-refresh {
+  background: none;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--texto-suave);
+}
+
+/* ── Mensajes ───────────────────────────────────────────────────── */
+.agenda-page__error,
+.agenda-page__loading {
+  padding: 10px 24px;
+  font-size: .85rem;
+}
+
+.agenda-page__error   { background: #fee2e2; color: #b91c1c; }
+.agenda-page__loading { background: #fffbeb; color: #92400e; }
+
+/* ── Layout principal ───────────────────────────────────────────── */
+.agenda-page__main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.agenda-page__contenido {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+/* ── Vista lista ────────────────────────────────────────────────── */
+.agenda-page__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 800px;
+}
+
+.agenda-page__vacio {
+  color: var(--texto-suave);
+  text-align: center;
+  padding: 48px;
+}
+
+/* ================================================================
+   CITA CARD
+   ================================================================ */
+.cita-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: box-shadow .15s, transform .1s;
+  box-shadow: var(--sombra);
+}
+
+.cita-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,.12);
+  transform: translateY(-1px);
+}
+
+.cita-card__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.cita-card__hora {
+  font-weight: 700;
+  font-size: .95rem;
+}
+
+.cita-card__badge {
+  font-size: .72rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+
+.cita-card__alerta { font-size: .9rem; }
+
+.cita-card__servicio {
+  margin: 0 0 4px;
+  font-size: .88rem;
+}
+
+.cita-card__tipo {
+  font-weight: 600;
+  color: var(--verde);
+}
+
+.cita-card__cliente,
+.cita-card__dir,
+.cita-card__anticipo {
+  margin: 2px 0;
+  font-size: .83rem;
+  color: var(--texto-suave);
+}
+
+/* ================================================================
+   DETALLE CITA
+   ================================================================ */
+.detalle-cita {
+  width: 360px;
+  min-width: 320px;
+  background: var(--blanco);
+  border-left: 1px solid var(--borde);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.detalle-cita__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 12px;
+}
+
+.detalle-cita__titulo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.detalle-cita__estado {
+  font-size: .73rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+
+.detalle-cita__cerrar {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: var(--texto-suave);
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.detalle-cita__body { padding: 0 20px 20px; }
+
+.detalle-cita__seccion {
+  margin-bottom: 18px;
+}
+
+.detalle-cita__seccion h3 {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--texto-suave);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin: 0 0 6px;
+}
+
+.detalle-cita__seccion p {
+  margin: 2px 0;
+  font-size: .88rem;
+}
+
+.detalle-cita__alerta {
+  color: #b45309;
+  font-size: .83rem;
+  background: #fffbeb;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.detalle-cita__notas {
+  background: var(--verde-bg);
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: .85rem;
+  white-space: pre-wrap;
+}
+
+.detalle-cita__textarea {
+  width: 100%;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: .85rem;
+  resize: vertical;
+  font-family: inherit;
+  color: var(--texto);
+  background: var(--fondo);
+  box-sizing: border-box;
+}
+
+.detalle-cita__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.detalle-cita__btn-estado {
+  border: 2px solid;
+  background: transparent;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+
+.detalle-cita__btn-estado:hover {
+  filter: brightness(.9);
+}
+
+.detalle-cita__btn-estado:disabled { opacity: .5; }
+
+.detalle-cita__maps-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: .83rem;
+  color: var(--verde);
+  text-decoration: underline;
+}
+
+.detalle-cita__referencia { color: var(--texto-suave); font-style: italic; }
+
+.detalle-cita__error   { color: #b91c1c; font-size: .83rem; }
+.detalle-cita__cargando { color: var(--texto-suave); font-size: .83rem; }
+
+/* ================================================================
+   CALENDARIO SEMANA
+   ================================================================ */
+.calendario-semana {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  overflow: hidden;
+  min-width: 600px;
+}
+
+.calendario-semana__header {
+  display: flex;
+  border-bottom: 2px solid var(--borde);
+}
+
+.calendario-semana__col-hora {
+  width: 56px;
+  flex-shrink: 0;
+}
+
+.calendario-semana__dia-header {
+  flex: 1;
+  text-align: center;
+  padding: 12px 4px;
+  border-left: 1px solid var(--borde);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.calendario-semana__dia-header.--hoy {
+  background: var(--verde-bg);
+}
+
+.calendario-semana__dia-nombre {
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--texto-suave);
+}
+
+.calendario-semana__dia-num {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.--hoy .calendario-semana__dia-num {
+  background: var(--verde);
+  color: #fff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .95rem;
+}
+
+.calendario-semana__body {
+  display: flex;
+  overflow-y: auto;
+  max-height: calc(100vh - 180px);
+}
+
+.calendario-semana__col-hora {
+  display: flex;
+  flex-direction: column;
+  width: 56px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--borde);
+}
+
+.calendario-semana__hora-label {
+  height: 60px;
+  display: flex;
+  align-items: flex-start;
+  padding: 4px 6px 0;
+  font-size: .72rem;
+  color: var(--texto-suave);
+  border-bottom: 1px solid var(--borde);
+  box-sizing: border-box;
+}
+
+.calendario-semana__col-dia {
+  flex: 1;
+  position: relative;
+  border-left: 1px solid var(--borde);
+}
+
+.calendario-semana__celda {
+  border-bottom: 1px solid var(--borde);
+  box-sizing: border-box;
+}
+
+.calendario-semana__cita {
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  border-radius: 6px;
+  padding: 4px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  cursor: pointer;
+  border: none;
+  text-align: left;
+  overflow: hidden;
+  transition: filter .15s;
+  z-index: 1;
+}
+
+.calendario-semana__cita:hover { filter: brightness(.92); }
+
+.calendario-semana__cita-hora {
+  font-size: .68rem;
+  font-weight: 700;
+  opacity: .85;
+}
+
+.calendario-semana__cita-nombre {
+  font-size: .75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

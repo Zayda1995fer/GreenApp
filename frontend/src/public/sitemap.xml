@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- ── Páginas principales ── -->
+  <url>
+    <loc>https://greenapp.com/</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://greenapp.com/login</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ── Módulo compras ── -->
+  <url>
+    <loc>https://greenapp.com/compras</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://greenapp.com/compras?tab=servicios</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://greenapp.com/compras/checkout</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://greenapp.com/compras/mis-ordenes</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ── Páginas de error ── -->
+  <url>
+    <loc>https://greenapp.com/502</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+  </url>
+
+  <url>
+    <loc>https://greenapp.com/mapa-del-sitio</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!--
+    SECCIONES DINÁMICAS — generadas automáticamente por el backend
+    Ver: backend/src/utils/generateSitemap.ts
+
+    Las siguientes URLs se generan dinámicamente:
+    /compras/producto/:id   → un <url> por cada producto activo
+    /compras/servicio/:id   → un <url> por cada servicio activo
+
+    Para regenerar ejecutar:
+    npm run generate:sitemap
+
+    El archivo resultante se guarda en frontend/public/sitemap.xml
+  -->
+
+</urlset>

@@ -1,0 +1,25 @@
+[33mb70d24d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mh6-creacion-agenda[m[33m, [m[1;31morigin/h6-creacion-agenda[m[33m)[m Merge branch 'main' into h6-creacion-agenda
+[33me4a15e0[m Merge pull request #37 from SekiroK5/h3-creacion-inventario
+[33ma9f4f0e[m correccion errores
+[33m7ed020b[m Merge branch 'main' of https://github.com/SekiroK5/GreenAPP into h3-creacion-inventario
+[33mdcec1ab[m Inventario y conexion a cloudinary
+[33m73d6781[m Merge pull request #36 from SekiroK5/h5-generar-recibo
+[33m8e74201[m[33m ([m[1;31morigin/h5-generar-recibo[m[33m)[m avance antes de pasar a recibo
+[33maff1c1f[m Implementación de Protección de Rutas por Rol, mejora de diseño en la visualización del uusuario
+[33m90ceec7[m Implementación de Protección de Rutas por Rol, mejora de diseño en la visualización del uusuario
+[33m7d309a4[m avance en compras
+[33meb3eab2[m avance en compras
+[33m662d2a2[m Merge pull request #35 from SekiroK5/h6-creacion-agenda
+[33mdfdcd3e[m Merge pull request #34 from SekiroK5/main
+[33m4fd8ed3[m Creación de la agenda, sin limitaciones por rol
+[33m49c5e62[m Merge pull request #17 from SekiroK5/h5-creacion-compras
+[33m2663513[m[33m ([m[1;31morigin/h5-creacion-compras[m[33m)[m Merge pull request #16 from SekiroK5/main
+[33m4a80d9c[m Merge pull request #11 from SekiroK5/h5-creacion-compras
+[33m60305a2[m agrega funcionalidad de compras
+[33m810577b[m Merge pull request #9 from SekiroK5/h2-creacion-login
+[33mc350e2f[m[33m ([m[1;31morigin/h2-creacion-login[m[33m)[m Merge pull request #8 from SekiroK5/main
+[33m26bd292[m Merge branch 'h2-creacion-login' into main
+[33m57dc4b0[m feat: implementar login con backend y JWT y mejora del disenio del frontend
+[33mf087b2d[m Merge pull request #7 from SekiroK5/h1-creacion-bd
+[33m9a9c5df[m[33m ([m[1;31morigin/h1-creacion-bd[m[33m)[m feat(backend): conexión a base de datos
+[33mb8fafe3[m Creacion de proyecto

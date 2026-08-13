@@ -1,0 +1,22 @@
+# ── robots.txt — GreenVivero ────────────────────────────────
+# Generado: 2026-04-09
+
+User-agent: *
+
+# Permitir acceso al sitio completo
+Allow: /
+
+# Bloquear rutas privadas / de administración
+Disallow: /admin/
+Disallow: /inventario/
+Disallow: /agenda/
+Disallow: /solicitudes/
+Disallow: /compras/checkout
+Disallow: /compras/mis-ordenes
+
+# Bloquear archivos de desarrollo
+Disallow: /*.json$
+Disallow: /api/
+
+# ── Referencia al sitemap ────────────────────────────────────
+Sitemap: https://greenvivero.com/sitemap.xml

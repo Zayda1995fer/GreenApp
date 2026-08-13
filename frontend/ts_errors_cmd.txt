@@ -1,0 +1,12 @@
+src/api/agendaService.ts(2,19): error TS2307: Cannot find module 'axios' or its corresponding type declarations.
+src/api/agendaService.ts(6,31): error TS7006: Parameter 'cfg' implicitly has an 'any' type.
+src/api/agendaService.ts(82,52): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/agendaService.ts(86,15): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/agendaService.ts(90,15): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/agendaService.ts(93,42): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/agendaService.ts(97,15): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/agendaService.ts(101,15): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/agendaService.ts(104,39): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/api/inventario.api.ts(1,19): error TS2307: Cannot find module 'axios' or its corresponding type declarations.
+src/pages/inventario/InventarioDashboard.tsx(6,3): error TS1484: 'InventarioItem' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/inventario/InventarioDashboard.tsx(7,3): error TS1484: 'MovimientoInventario' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.

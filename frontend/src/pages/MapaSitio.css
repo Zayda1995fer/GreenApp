@@ -1,0 +1,126 @@
+.mapa-page { min-height: 100vh; background: #f8fbf9; }
+
+/* ── Hero ── */
+.mapa-hero {
+  background: linear-gradient(135deg, #0f3d1c 0%, #1e5c2c 100%);
+  padding: 48px 36px;
+}
+.mapa-hero-content { max-width: 720px; margin: 0 auto; }
+.mapa-eyebrow {
+  display: inline-block;
+  background: rgba(141,212,160,0.2); color: #8dd4a0;
+  font-size: 11px; font-weight: 700; letter-spacing: 2.5px;
+  text-transform: uppercase; padding: 5px 16px; border-radius: 100px;
+  margin-bottom: 14px;
+}
+.mapa-titulo {
+  font-family: 'Playfair Display', serif; font-weight: 700;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem); color: #fff;
+  margin: 0 0 10px; line-height: 1.15;
+}
+.mapa-sub { color: rgba(255,255,255,0.65); font-size: 15px; margin: 0; }
+
+/* ── Wrap ── */
+.mapa-wrap { max-width: 860px; margin: 0 auto; padding: 36px 24px 60px; }
+
+/* ── Leyenda ── */
+.mapa-leyenda {
+  display: flex; gap: 20px; flex-wrap: wrap;
+  background: #fff; border: 1px solid #d4ead9;
+  border-radius: 14px; padding: 16px 20px;
+  margin-bottom: 28px;
+}
+.leyenda-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #4a5c4d; }
+
+/* Badges */
+.badge-200 {
+  background: #edf6ef; color: #2f6d3c;
+  border: 1px solid #8dd4a0;
+  font-size: 10.5px; font-weight: 700; padding: 3px 10px; border-radius: 100px;
+  white-space: nowrap;
+}
+.badge-dinamico {
+  background: #eff6ff; color: #1d4ed8;
+  border: 1px solid #93c5fd;
+  font-size: 10.5px; font-weight: 700; padding: 3px 10px; border-radius: 100px;
+  white-space: nowrap;
+}
+.badge-admin {
+  background: #fef3ef; color: #b45309;
+  border: 1px solid #fcd34d;
+  font-size: 10.5px; font-weight: 700; padding: 3px 10px; border-radius: 100px;
+  white-space: nowrap;
+}
+
+/* ── Árbol ── */
+.mapa-arbol { display: flex; flex-direction: column; gap: 10px; }
+
+/* ── Nodo ── */
+.nodo { display: flex; flex-direction: column; }
+
+.nodo-item {
+  display: flex; align-items: flex-start; gap: 14px;
+  background: #fff; border: 1.5px solid #d4ead9;
+  border-radius: 14px; padding: 16px 18px;
+  cursor: pointer; transition: all 0.22s ease;
+  text-decoration: none;
+}
+.nodo-item:hover {
+  border-color: #4a9960;
+  box-shadow: 0 4px 18px rgba(30,92,44,0.1);
+  transform: translateX(4px);
+}
+.nodo-item.dinamico { border-color: #bfdbfe; cursor: default; }
+.nodo-item.dinamico:hover { transform: none; box-shadow: none; border-color: #93c5fd; }
+.nodo-item.admin { border-color: #fde68a; cursor: pointer; }
+.nodo-item.admin:hover { border-color: #fcd34d; box-shadow: 0 4px 18px rgba(180,83,9,0.08); }
+
+.nodo-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+
+.nodo-info { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.nodo-label { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 15px; color: #1a2e1e; }
+.nodo-path { font-size: 12px; color: #4a9960; font-family: monospace; }
+.nodo-desc { font-size: 13px; color: #4a5c4d; margin-top: 2px; }
+
+.nodo-badges { display: flex; align-items: center; flex-shrink: 0; }
+
+/* ── Hijos (nivel 1) ── */
+.nodo-hijos {
+  margin-left: 28px; margin-top: 6px;
+  padding-left: 16px;
+  border-left: 2px solid #d4ead9;
+  display: flex; flex-direction: column; gap: 6px;
+}
+
+.nivel-1 .nodo-item {
+  background: #f8fbf9;
+  border-radius: 12px; padding: 13px 16px;
+}
+.nivel-1 .nodo-label { font-size: 14px; }
+.nivel-1 .nodo-icon  { font-size: 18px; }
+
+/* ── Nota sitemap ── */
+.mapa-nota {
+  display: flex; align-items: flex-start; gap: 14px;
+  background: #fff; border: 1px solid #d4ead9;
+  border-left: 3px solid #4a9960;
+  border-radius: 14px; padding: 18px 20px;
+  margin-top: 32px;
+}
+.mapa-nota span { font-size: 24px; flex-shrink: 0; }
+.nota-titulo { font-weight: 700; font-size: 14px; color: #1a2e1e; margin: 0 0 6px; }
+.nota-desc { font-size: 13px; color: #4a5c4d; margin: 0; line-height: 1.65; }
+.nota-desc code {
+  background: #edf6ef; color: #1e5c2c;
+  padding: 2px 7px; border-radius: 5px;
+  font-size: 12px;
+}
+.nota-desc a { color: #2f6d3c; font-weight: 600; }
+.nota-desc a:hover { color: #1e5c2c; }
+
+@media (max-width: 600px) {
+  .mapa-hero { padding: 36px 20px; }
+  .mapa-wrap { padding: 24px 16px 48px; }
+  .nodo-hijos { margin-left: 14px; }
+  .mapa-leyenda { gap: 12px; }
+}

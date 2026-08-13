@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+/* === VARIABLES === */
+:root {
+  --green-900: #0f3d1c;
+  --green-800: #1e5c2c;
+  --green-700: #2f6d3c;
+  --green-500: #4a9960;
+  --green-300: #8dd4a0;
+  --green-100: #d4ead9;
+  --green-50:  #edf6ef;
+  --white:     #ffffff;
+  --off-white: #f8fbf9;
+  --text-dark: #1a2e1e;
+  --text-mid:  #4a5c4d;
+  --text-soft: #8aa08d;
+
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--text-dark);
+  background-color: var(--off-white);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* === RESET === */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--off-white);
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(141, 212, 160, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 80% 100%, rgba(47, 109, 60, 0.08) 0%, transparent 50%);
+}
+
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* === TYPOGRAPHY === */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green-800);
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.4rem, 3vw, 2.2rem); }
+h3 { font-size: 1.2rem; }
+
+p {
+  color: var(--text-mid);
+  font-size: 1rem;
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--green-700);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--green-500);
+}
+
+/* === BUTTONS === */
+button, .btn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 100px;
+  border: none;
+  padding: 12px 28px;
+  transition: all 0.25s ease;
+  letter-spacing: 0.3px;
+}
+
+.btn-primary {
+  background-color: var(--green-800);
+  color: var(--white);
+  box-shadow: 0 4px 15px rgba(30, 92, 44, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: var(--green-900);
+  box-shadow: 0 6px 22px rgba(30, 92, 44, 0.38);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--green-800);
+  border: 2px solid var(--green-300);
+}
+
+.btn-outline:hover {
+  background-color: var(--green-50);
+  border-color: var(--green-700);
+}
+
+/* === INPUTS === */
+input, textarea, select {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background: var(--white);
+  border: 1.5px solid var(--green-100);
+  border-radius: 10px;
+  padding: 12px 16px;
+  width: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--green-500);
+  box-shadow: 0 0 0 4px rgba(74, 153, 96, 0.12);
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--text-soft);
+}
+
+/* === CARDS === */
+.card {
+  background: var(--white);
+  border-radius: 18px;
+  border: 1px solid var(--green-100);
+  box-shadow: 0 4px 24px rgba(30, 92, 44, 0.06);
+  padding: 32px;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 36px rgba(30, 92, 44, 0.12);
+  transform: translateY(-2px);
+}
+
+/* === DECORATIVE DIVIDER === */
+.divider {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--green-500), var(--green-300));
+  border-radius: 99px;
+  margin: 12px auto 0;
+}
